@@ -2,6 +2,10 @@
 
 **Project by Harsha Bidarakoppa**
 
+## 📸 Dashboard Preview
+
+![Flight Delays and Cancellations Power BI Dashboard](https://raw.githubusercontent.com/nikhilratagal03/Flight-Delays-and-Cancellations-Analysis/main/Flight%20delay%20analysis%20screenshot.png)
+
 ## 📌 Overview
 This project analyzes flight delays and cancellations (2019–2023) to identify common causes of flight disruptions and evaluate airline performance using an interactive Power BI dashboard.
 
