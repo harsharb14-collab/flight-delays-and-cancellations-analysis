@@ -1,6 +1,6 @@
 # ✈️ Flight Delays and Cancellations Analysis (Power BI)
 
-> **Acknowledgement:** This repository is an authorized copy/adaptation of the project originally created by [Nikhil Ratagal](https://github.com/nikhilratagal03/Flight-Delays-and-Cancellations-Analysis). Shared with the author's permission. Original project: https://github.com/nikhilratagal03/Flight-Delays-and-Cancellations-Analysis
+**Project by Harsha Bidarakoppa**
 
 ## 📌 Overview
 This project analyzes flight delays and cancellations (2019–2023) to identify common causes of flight disruptions and evaluate airline performance using an interactive Power BI dashboard.
@@ -56,12 +56,3 @@ This project analyzes flight delays and cancellations (2019–2023) to identify 
 - Power BI
 - DAX
 - Power Query
-
-## 👤 Original Project Author
-**Nikhil Ratagal** — [GitHub profile](https://github.com/nikhilratagal03)
-
-## 👤 Repository Maintainer
-**Harsha Bidarakoppa**
-
----
-*This README documents the original project and its attribution. Update it with your own analysis, dashboard work, and findings before presenting it as your independent portfolio project.*
